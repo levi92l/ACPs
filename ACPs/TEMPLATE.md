@@ -1,9 +1,9 @@
 ```text
 ACP: <PR Number>
 Title: <ACP title>
-Author(s): <a list of the author's name(s) and optionally contact info (email, X, GitHub, etc.): FirstName LastName <foo@bar.com>
+Author(s): <a list of the author's name(s) and optionally contact info: FirstName LastName <foo@bar.com>>
 Discussions-To: <GitHub Discussion URL>
-Status: <Proposed, Recommended, Stale>
+Status: <Proposed, Implementable, Recommended, Stale>
 Track: <Standards, Best Practices, Meta>
 Replaces (*optional): <ACP number>
 Superseded-By (*optional): <ACP number>
